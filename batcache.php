@@ -3,7 +3,7 @@
  * Plugin Name: Batcache Manager
  * Plugin URI: https://github.com/BeAPI/batcache
  * Description: Optional plugin that improves Batcache. Batcache uses the WordPress object cache API to store and serve rendered pages (Redis, Memcached, or any compatible backend).
- * Version: 1.7
+ * Version: 1.7.1
  * Author: Be API (previously : Andy Skelton, Automattic)
  * Author URI: https://beapi.fr
  * License: GPL-2.0-or-later

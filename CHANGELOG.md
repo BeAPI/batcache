@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.7.1
+- Composer: allow `composer/installers` ^1.0 || ^2.0 (lock updated to v2.4.0)
+- Align `advanced-cache.php` version header with the plugin version
+
 ## 1.7
 - Add WP CLI command to purge entire batcache group
 
